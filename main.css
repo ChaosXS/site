@@ -1,0 +1,163 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #222;
+  padding-top: 70px; /* espaço para navbar fixa */
+}
+
+/* Navbar fixa e com transição */
+nav.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1030;
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+  transition: top 0.3s ease-in-out;
+}
+.navbar-brand {
+  font-weight: 700;
+}
+.nav-link {
+  color: #444 !important;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #0d6efd !important;
+  font-weight: 700;
+}
+
+/* Header (Home) */
+#home {
+  background: linear-gradient(90deg, #0d6efdcc, #0d6efdcc), url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+  color: white;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+#home h1 {
+  font-weight: 800;
+  font-size: 3rem;
+}
+#home p {
+  font-size: 1.25rem;
+  margin: 20px 0 40px;
+}
+#home .btn-primary {
+  background-color: #ffc107;
+  border: none;
+  color: #222;
+  font-weight: 700;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+#home .btn-primary:hover {
+  background-color: #e0a800;
+  color: #111;
+}
+
+/* Serviços - Carousel */
+#servicos h2 {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+.carousel-inner img {
+  border-radius: 1rem;
+  height: 400px;
+  object-fit: cover;
+}
+.carousel-caption {
+  background-color: rgba(13, 110, 253, 0.75);
+  border-radius: 0.5rem;
+  padding: 1rem 1.5rem;
+  text-align: left;
+}
+.carousel-caption h5 {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+.carousel-caption p {
+  font-weight: 500;
+}
+
+/* Galeria */
+#galeria {
+  background-color: #f8f9fa;
+}
+#galeria h2 {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-bottom: 3rem;
+}
+.card {
+  border-radius: 1rem;
+  border: none;
+  box-shadow: 0 6px 15px rgb(13 110 253 / 0.2);
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgb(13 110 253 / 0.3);
+}
+.card-img-top {
+  border-radius: 1rem 1rem 0 0;
+  height: 250px;
+  object-fit: cover;
+}
+.card-body {
+  padding: 1.5rem;
+}
+.card-title {
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.card-text {
+  color: #555;
+  font-weight: 500;
+}
+
+/* Contato */
+#contato {
+  text-align: center;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+#contato h2 {
+  color: #0d6efd;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+#contato p {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 2rem;
+  font-size: 1.2rem;
+}
+#contato .d-flex a {
+  font-size: 2.5rem;
+  color: #0d6efd;
+  margin: 0 1rem;
+  transition: color 0.3s ease;
+}
+#contato .d-flex a:hover {
+  color: #ffc107;
+}
+#contato .mensagem-final {
+  margin-top: 1.5rem;
+  color: #666;
+  font-style: italic;
+}
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #ddd;
+  font-weight: 500;
+  padding: 1rem 0;
+}
